@@ -1,0 +1,4 @@
+{
+  "_comment": "Per-project Claude Code overrides. Inherits from ~/.claude/settings.json.",
+  "includeCoAuthoredBy": true
+}
