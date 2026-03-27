@@ -1,0 +1,43 @@
+{
+  "autoCompactThreshold": 0.7,
+  "verboseOutput": false,
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/pre-tool-use/scope-guard.sh"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/post-tool-use/verify-edits.sh"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/stop/session-snapshot.sh"
+          },
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/stop/cleanup-tmp.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
