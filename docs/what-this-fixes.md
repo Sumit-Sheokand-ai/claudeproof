@@ -1,4 +1,4 @@
-# What claude-upgrade Fixes
+# What claudeproof Fixes
 
 | File | Fixes | Issue |
 |------|-------|-------|

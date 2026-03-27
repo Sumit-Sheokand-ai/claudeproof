@@ -1,12 +1,12 @@
-# claude-upgrade
+# claudeproof
 
 One-command fix kit for the 10 most common Claude Code breakpoints.
 
 ## Install
 
 ```bash
-git clone https://github.com/<your-org>/claude-upgrade
-cd claude-upgrade
+git clone https://github.com/Sumit-Sheokand-ai/claudeproof
+cd claudeproof
 ./install.sh
 ```
 
@@ -14,7 +14,7 @@ cd claude-upgrade
 
 ```bash
 cd your-project
-/path/to/claude-upgrade/project-init.sh
+/path/to/claudeproof/project-init.sh
 ```
 
 Then fill in the generated `CLAUDE.md` sections.
@@ -26,7 +26,7 @@ See [docs/what-this-fixes.md](docs/what-this-fixes.md).
 ## Update
 
 ```bash
-git pull && ./install.sh --update
+cd claudeproof && git pull && ./install.sh
 ```
 
 ## Uninstall

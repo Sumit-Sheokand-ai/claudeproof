@@ -1,6 +1,6 @@
 # Contributing a New Fix
 
-Each fix in claude-upgrade is one of:
+Each fix in claudeproof is one of:
 - A hook script in `global/hooks/<event>/`
 - A CLAUDE.md instruction in `global/CLAUDE.md`
 - A settings entry in `global/settings.json`
