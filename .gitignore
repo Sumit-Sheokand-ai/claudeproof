@@ -1,0 +1,4 @@
+# bats test temp files
+tests/tmp/
+# OS
+.DS_Store
